@@ -1,89 +1,28 @@
-# Anirudh
+# Anirudh Jain
 
-**B.Tech, Information Technology & Mathematical Innovations** | Cluster Innovation Centre, University of Delhi
+I am a third-year B.Tech student in Information Technology and Mathematical Innovation at Cluster Innovation Centre, University of Delhi. I work on backend services and machine learning tools, and I graduate in 2028.
 
-I build **production-grade ML systems** that solve real problems. Currently developing an AI tool that generates personalized study guides from exam papers using NLP and LLM.
+**My portfolio: [anirudhjain.dev](https://anirudhjain.dev/)**
 
----
+## Team projects, and my part in each
 
-## 🎯 Focus
+- **Bird Wanderer**, a birdwatching app for web and Android. One sanctuary's page kept failing. eBird was sending 149 reports for it, and 41 of them came from other places. I found the cause, made the server keep only the right ones and added a test. I also led the five-person team. [The commit with my fix](https://github.com/JinxedAsh/bird-wanderer-complete/commit/ad0434c), merged by my teammate Ayush along with other changes.
+- **News Credibility** scores a news story from 0 to 100 on how well the evidence supports it. My part was the design of the scoring: a trained model learns how much to trust each check, instead of fixed weights. [Code](https://github.com/Anirudh2007/news-credibility)
+- **YouTube Comment Toxicity Analyser** flags toxic comments in English, Hindi and Hinglish. I redesigned the website and added the official YouTube API as a backup, for when the main source is blocked. [The commit with the backup](https://github.com/s0ura8hs/youtube-toxicity-complete/commit/02df452)
+- **Core Pricing** shows how wrong predictions change ride-hailing matches and prices. I am one of its three authors. [Try it](https://anirudh2007.github.io/core-pricing/) or [read the code](https://github.com/Anirudh2007/core-pricing)
 
-- **AI/ML:** Bayesian methods, interpretable classifiers, data pipelines
-- **Software Engineering:** Testing, documentation, production code
-- **Open Source:** Building collaborative habits for GSoC readiness
+## Being rebuilt this week
 
----
+Three older projects. The new code goes up in steps, and each one gets a demo that runs in the browser. The two medical ones are for learning only.
 
-## 🚀 Featured Projects
+- **[Drug dosage simulator](https://github.com/Anirudh2007/Drug_Dosage_Simulator).** How the level of a medicine in the blood changes over repeated doses. The new model is up, fitted to readings from 12 people.
+- **[Diabetes risk model](https://github.com/Anirudh2007/Diabetes_Risk_Model).** A small statistical model written from scratch in Python. Sourabh committed the first version of the code.
+- **[Image processor](https://github.com/Anirudh2007/Image_processor).** A command-line image tool written in C.
 
-### [Diabetes Risk Prediction](https://github.com/Anirudh2007/Diabetes_Risk_Model)
-*Bayesian classifier for diabetes risk from clinical biomarkers*
+## Open source
 
-[![Python](https://img.shields.io/badge/python-3.8+-blue)](https://www.python.org)
-[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Code quality](https://img.shields.io/badge/code_quality-production-brightgreen)]()
+I applied to Google Summer of Code 2026 with a proposal for GIMP. It was not accepted, and I am preparing for 2027. [What I proposed and learned](https://github.com/Anirudh2007/Anirudh2007/issues/1)
 
-- Implemented QDA from scratch using Gaussian Bayes' theorem
-- 79% accuracy with comprehensive evaluation metrics  
-- Production code: modular structure, data validation, Flask web UI + CLI
-- **Insights:** Shows ML fundamentals, mathematical rigor, and engineering practices
+## Contact
 
-**[→ View on GitHub](https://github.com/Anirudh2007/Diabetes_Risk_Model)**
-
----
-
-### [Drug Dosage Simulator](https://github.com/Anirudh2007/Drug_Dosage_Simulator)
-*Pharmacokinetic simulation for time-dependent drug concentration*
-
-[![Python](https://img.shields.io/badge/python-3.8+-blue)](https://www.python.org)
-
-- Models drug elimination and accumulation over time
-- Configurable dosing schedules and pharmacokinetic parameters
-- Visualizations and exportable results
-- **Insights:** Demonstrates simulation logic and domain-specific problem solving
-
-**[→ View on GitHub](https://github.com/Anirudh2007/Drug_Dosage_Simulator)**
-
----
-
-## 🏗️ In Development
-
-### Study Guide Generator
-*AI-powered study tool analyzing exam papers and syllabi*
-
-- Extracts and ranks questions by frequency and marks weight
-- Generates source-cited answers using LLM + RAG
-- Identifies syllabus gaps and creates targeted practice questions
-- Produces final cheat sheet with topic prioritization
-
-**Tech:** Python, NLP, RAG, LLM | *Status: ~50% — launching Q3 2026*
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:** Python · C++  
-**ML/Data:** NumPy · Pandas · scikit-learn  
-**Tools:** Git · Linux · Bash · VS Code  
-**Learning:** PyTorch · Docker · System Design
-
----
-
-## 🤝 Open Source & GSoC
-
-**GSoC 2026 Applicant:** Submitted proposal for Better math expressions UI/UX . While not accepted, the experience strengthened my understanding of open-source collaboration, proposal writing and community engagement. Currently applying to GSoC 2027 with improved fundamentals.
-
-Working on:
-- [ ] Contributing to at least 3 established open-source projects
-- [ ] Building production grade ML tools to help out with real life problems and improving quality of life
-
-**Resources:**
-- 📖 [GSoC 2026 Proposal & Learnings](https://github.com/Anirudh2007/Anirudh2007/issues/1)
-
----
-
-## 📬 Contact
-
-- **Email:** toanirudhjain2007@gmail.com
-- **LinkedIn:** [linkedin.com/in/anirudhjain07](https://linkedin.com/in/anirudhjain07)
-- **GitHub:** [@Anirudh2007](https://github.com/Anirudh2007)
+[Portfolio](https://anirudhjain.dev/), [LinkedIn](https://www.linkedin.com/in/anijain07), [email](mailto:toanirudhjain2007@gmail.com)
