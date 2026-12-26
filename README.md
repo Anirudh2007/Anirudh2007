@@ -11,17 +11,17 @@ I am a third-year B.Tech student in Information Technology and Mathematical Inno
 - **YouTube Comment Toxicity Analyser** flags toxic comments in English, Hindi and Hinglish. I redesigned the website and added the official YouTube API as a backup, for when the main source is blocked. [The commit with the backup](https://github.com/s0ura8hs/youtube-toxicity-complete/commit/02df452)
 - **Core Pricing** shows how wrong predictions change ride-hailing matches and prices. I am one of its three authors. [Try it](https://anirudh2007.github.io/core-pricing/) or [read the code](https://github.com/Anirudh2007/core-pricing)
 
-## Being rebuilt this week
+## Three small demos
 
-Three older projects. The new code goes up in steps, and each one gets a demo that runs in the browser. The two medical ones are for learning only.
+Each one runs in the browser. The two medical ones are for learning only.
 
-- **[Drug dosage simulator](https://github.com/Anirudh2007/Drug_Dosage_Simulator).** How the level of a medicine in the blood changes over repeated doses. The new model is up, fitted to readings from 12 people.
-- **[Diabetes risk model](https://github.com/Anirudh2007/Diabetes_Risk_Model).** A small statistical model written from scratch in Python. Sourabh committed the first version of the code.
-- **[Image processor](https://github.com/Anirudh2007/Image_processor).** A command-line image tool written in C.
+- **Drug dosage simulator** shows how the level of a medicine in the blood changes over repeated doses. [Try it](https://anirudh2007.github.io/Drug_Dosage_Simulator/) or [read the code](https://github.com/Anirudh2007/Drug_Dosage_Simulator)
+- **Diabetes risk model** lets you play against a small statistical model and see where it gets things wrong. Sourabh committed the first version of the code. [Try it](https://anirudh2007.github.io/Diabetes_Risk_Model/) or [read the code](https://github.com/Anirudh2007/Diabetes_Risk_Model)
+- **Image processor** runs seven filters written in C on your own photo. [Try it](https://anirudh2007.github.io/Image_processor/) or [read the code](https://github.com/Anirudh2007/Image_processor)
 
 ## Open source
 
-I applied to Google Summer of Code 2026 with a proposal for GIMP. It was not accepted, and I am preparing for 2027. [What I proposed and learned](https://github.com/Anirudh2007/Anirudh2007/issues/1)
+I applied to Google Summer of Code 2026 with a proposal for GIMP. It was not accepted and I am preparing for 2027. [What I proposed and learned](https://github.com/Anirudh2007/Anirudh2007/issues/1)
 
 ## Contact
 
